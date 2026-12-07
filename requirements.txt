@@ -1,1 +1,5 @@
-# Registrar aquí las dependencias conforme avance la implementación.
+numpy==2.4.6
+pandas==3.1.2
+ucimlrepo==0.0.7
+scikit-learn==1.9.1
+ipykernel==7.4.0
