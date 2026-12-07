@@ -1,0 +1,863 @@
+{
+  "schema_version": "1.0",
+  "generated_at_utc": "2026-12-07T05:09:38.046636+00:00",
+  "overview": {
+    "rows": 30000,
+    "columns": 25,
+    "memory_bytes": 6000132,
+    "dtype_counts": {
+      "int64": 25
+    },
+    "missing_cells": 0,
+    "missing_pct": 0.0,
+    "columns_with_missing": 0,
+    "columns_over_50pct_missing": 0,
+    "incomplete_rows": 0,
+    "incomplete_rows_pct": 0.0,
+    "duplicate_rows": 0,
+    "duplicate_column_names": [],
+    "identical_column_groups": [],
+    "shared_missingness_groups": 0,
+    "variables_in_shared_missingness_groups": 0,
+    "findings_count": 12,
+    "review_findings_count": 12,
+    "info_findings_count": 0
+  },
+  "variables": [
+    {
+      "position": 12,
+      "column": "BILL_AMT1",
+      "dtype": "int64",
+      "statistical_type": "Cuantitativa monetaria",
+      "description": "Saldo del estado de cuenta",
+      "rows": 30000,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_values": 22723,
+      "unique_ratio_pct": 75.74333,
+      "zero_count": 2008,
+      "zero_pct_of_all_rows": 6.69333,
+      "all_missing": false,
+      "constant_observed": false,
+      "findings_count": 1,
+      "attention": "review"
+    },
+    {
+      "position": 13,
+      "column": "BILL_AMT2",
+      "dtype": "int64",
+      "statistical_type": "Cuantitativa monetaria",
+      "description": "Saldo del estado de cuenta",
+      "rows": 30000,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_values": 22346,
+      "unique_ratio_pct": 74.48667,
+      "zero_count": 2506,
+      "zero_pct_of_all_rows": 8.35333,
+      "all_missing": false,
+      "constant_observed": false,
+      "findings_count": 1,
+      "attention": "review"
+    },
+    {
+      "position": 14,
+      "column": "BILL_AMT3",
+      "dtype": "int64",
+      "statistical_type": "Cuantitativa monetaria",
+      "description": "Saldo del estado de cuenta",
+      "rows": 30000,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_values": 22026,
+      "unique_ratio_pct": 73.42,
+      "zero_count": 2870,
+      "zero_pct_of_all_rows": 9.56667,
+      "all_missing": false,
+      "constant_observed": false,
+      "findings_count": 1,
+      "attention": "review"
+    },
+    {
+      "position": 15,
+      "column": "BILL_AMT4",
+      "dtype": "int64",
+      "statistical_type": "Cuantitativa monetaria",
+      "description": "Saldo del estado de cuenta",
+      "rows": 30000,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_values": 21548,
+      "unique_ratio_pct": 71.82667,
+      "zero_count": 3195,
+      "zero_pct_of_all_rows": 10.65,
+      "all_missing": false,
+      "constant_observed": false,
+      "findings_count": 1,
+      "attention": "review"
+    },
+    {
+      "position": 16,
+      "column": "BILL_AMT5",
+      "dtype": "int64",
+      "statistical_type": "Cuantitativa monetaria",
+      "description": "Saldo del estado de cuenta",
+      "rows": 30000,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_values": 21010,
+      "unique_ratio_pct": 70.03333,
+      "zero_count": 3506,
+      "zero_pct_of_all_rows": 11.68667,
+      "all_missing": false,
+      "constant_observed": false,
+      "findings_count": 1,
+      "attention": "review"
+    },
+    {
+      "position": 17,
+      "column": "BILL_AMT6",
+      "dtype": "int64",
+      "statistical_type": "Cuantitativa monetaria",
+      "description": "Saldo del estado de cuenta",
+      "rows": 30000,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_values": 20604,
+      "unique_ratio_pct": 68.68,
+      "zero_count": 4020,
+      "zero_pct_of_all_rows": 13.4,
+      "all_missing": false,
+      "constant_observed": false,
+      "findings_count": 1,
+      "attention": "review"
+    },
+    {
+      "position": 0,
+      "column": "ID",
+      "dtype": "int64",
+      "statistical_type": "Identifier",
+      "description": "Identificador del cliente",
+      "rows": 30000,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_values": 30000,
+      "unique_ratio_pct": 100.0,
+      "zero_count": 0,
+      "zero_pct_of_all_rows": 0.0,
+      "all_missing": false,
+      "constant_observed": false,
+      "findings_count": 1,
+      "attention": "review"
+    },
+    {
+      "position": 18,
+      "column": "PAY_AMT1",
+      "dtype": "int64",
+      "statistical_type": "Cuantitativa monetaria",
+      "description": "Monto pagado",
+      "rows": 30000,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_values": 7943,
+      "unique_ratio_pct": 26.47667,
+      "zero_count": 5249,
+      "zero_pct_of_all_rows": 17.49667,
+      "all_missing": false,
+      "constant_observed": false,
+      "findings_count": 1,
+      "attention": "review"
+    },
+    {
+      "position": 20,
+      "column": "PAY_AMT3",
+      "dtype": "int64",
+      "statistical_type": "Cuantitativa monetaria",
+      "description": "Monto pagado",
+      "rows": 30000,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_values": 7518,
+      "unique_ratio_pct": 25.06,
+      "zero_count": 5968,
+      "zero_pct_of_all_rows": 19.89333,
+      "all_missing": false,
+      "constant_observed": false,
+      "findings_count": 1,
+      "attention": "review"
+    },
+    {
+      "position": 21,
+      "column": "PAY_AMT4",
+      "dtype": "int64",
+      "statistical_type": "Cuantitativa monetaria",
+      "description": "Monto pagado",
+      "rows": 30000,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_values": 6937,
+      "unique_ratio_pct": 23.12333,
+      "zero_count": 6408,
+      "zero_pct_of_all_rows": 21.36,
+      "all_missing": false,
+      "constant_observed": false,
+      "findings_count": 1,
+      "attention": "review"
+    },
+    {
+      "position": 22,
+      "column": "PAY_AMT5",
+      "dtype": "int64",
+      "statistical_type": "Cuantitativa monetaria",
+      "description": "Monto pagado",
+      "rows": 30000,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_values": 6897,
+      "unique_ratio_pct": 22.99,
+      "zero_count": 6703,
+      "zero_pct_of_all_rows": 22.34333,
+      "all_missing": false,
+      "constant_observed": false,
+      "findings_count": 1,
+      "attention": "review"
+    },
+    {
+      "position": 23,
+      "column": "PAY_AMT6",
+      "dtype": "int64",
+      "statistical_type": "Cuantitativa monetaria",
+      "description": "Monto pagado",
+      "rows": 30000,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_values": 6939,
+      "unique_ratio_pct": 23.13,
+      "zero_count": 7173,
+      "zero_pct_of_all_rows": 23.91,
+      "all_missing": false,
+      "constant_observed": false,
+      "findings_count": 1,
+      "attention": "review"
+    },
+    {
+      "position": 5,
+      "column": "AGE",
+      "dtype": "int64",
+      "statistical_type": "Cuantitativa discreta",
+      "description": "Edad del cliente",
+      "rows": 30000,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_values": 56,
+      "unique_ratio_pct": 0.18667,
+      "zero_count": 0,
+      "zero_pct_of_all_rows": 0.0,
+      "all_missing": false,
+      "constant_observed": false,
+      "findings_count": 0,
+      "attention": "none"
+    },
+    {
+      "position": 24,
+      "column": "DEFAULT",
+      "dtype": "int64",
+      "statistical_type": "Categórica binaria",
+      "description": "Incumplimiento de pago del mes siguiente",
+      "rows": 30000,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_values": 2,
+      "unique_ratio_pct": 0.00667,
+      "zero_count": 23364,
+      "zero_pct_of_all_rows": 77.88,
+      "all_missing": false,
+      "constant_observed": false,
+      "findings_count": 0,
+      "attention": "none"
+    },
+    {
+      "position": 3,
+      "column": "EDUCATION",
+      "dtype": "int64",
+      "statistical_type": "Categórica nominal",
+      "description": "Nivel educativo",
+      "rows": 30000,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_values": 7,
+      "unique_ratio_pct": 0.02333,
+      "zero_count": 14,
+      "zero_pct_of_all_rows": 0.04667,
+      "all_missing": false,
+      "constant_observed": false,
+      "findings_count": 0,
+      "attention": "none"
+    },
+    {
+      "position": 1,
+      "column": "LIMIT_BAL",
+      "dtype": "int64",
+      "statistical_type": "Cuantitativa monetaria",
+      "description": "Límite de crédito autorizado",
+      "rows": 30000,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_values": 81,
+      "unique_ratio_pct": 0.27,
+      "zero_count": 0,
+      "zero_pct_of_all_rows": 0.0,
+      "all_missing": false,
+      "constant_observed": false,
+      "findings_count": 0,
+      "attention": "none"
+    },
+    {
+      "position": 4,
+      "column": "MARRIAGE",
+      "dtype": "int64",
+      "statistical_type": "Categórica nominal",
+      "description": "Estado civil",
+      "rows": 30000,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_values": 4,
+      "unique_ratio_pct": 0.01333,
+      "zero_count": 54,
+      "zero_pct_of_all_rows": 0.18,
+      "all_missing": false,
+      "constant_observed": false,
+      "findings_count": 0,
+      "attention": "none"
+    },
+    {
+      "position": 6,
+      "column": "PAY_0",
+      "dtype": "int64",
+      "statistical_type": "Estado de pago codificado",
+      "description": "Estado de pago",
+      "rows": 30000,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_values": 11,
+      "unique_ratio_pct": 0.03667,
+      "zero_count": 14737,
+      "zero_pct_of_all_rows": 49.12333,
+      "all_missing": false,
+      "constant_observed": false,
+      "findings_count": 0,
+      "attention": "none"
+    },
+    {
+      "position": 7,
+      "column": "PAY_2",
+      "dtype": "int64",
+      "statistical_type": "Estado de pago codificado",
+      "description": "Estado de pago",
+      "rows": 30000,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_values": 11,
+      "unique_ratio_pct": 0.03667,
+      "zero_count": 15730,
+      "zero_pct_of_all_rows": 52.43333,
+      "all_missing": false,
+      "constant_observed": false,
+      "findings_count": 0,
+      "attention": "none"
+    },
+    {
+      "position": 8,
+      "column": "PAY_3",
+      "dtype": "int64",
+      "statistical_type": "Estado de pago codificado",
+      "description": "Estado de pago",
+      "rows": 30000,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_values": 11,
+      "unique_ratio_pct": 0.03667,
+      "zero_count": 15764,
+      "zero_pct_of_all_rows": 52.54667,
+      "all_missing": false,
+      "constant_observed": false,
+      "findings_count": 0,
+      "attention": "none"
+    },
+    {
+      "position": 9,
+      "column": "PAY_4",
+      "dtype": "int64",
+      "statistical_type": "Estado de pago codificado",
+      "description": "Estado de pago",
+      "rows": 30000,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_values": 11,
+      "unique_ratio_pct": 0.03667,
+      "zero_count": 16455,
+      "zero_pct_of_all_rows": 54.85,
+      "all_missing": false,
+      "constant_observed": false,
+      "findings_count": 0,
+      "attention": "none"
+    },
+    {
+      "position": 10,
+      "column": "PAY_5",
+      "dtype": "int64",
+      "statistical_type": "Estado de pago codificado",
+      "description": "Estado de pago",
+      "rows": 30000,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_values": 10,
+      "unique_ratio_pct": 0.03333,
+      "zero_count": 16947,
+      "zero_pct_of_all_rows": 56.49,
+      "all_missing": false,
+      "constant_observed": false,
+      "findings_count": 0,
+      "attention": "none"
+    },
+    {
+      "position": 11,
+      "column": "PAY_6",
+      "dtype": "int64",
+      "statistical_type": "Estado de pago codificado",
+      "description": "Estado de pago",
+      "rows": 30000,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_values": 10,
+      "unique_ratio_pct": 0.03333,
+      "zero_count": 16286,
+      "zero_pct_of_all_rows": 54.28667,
+      "all_missing": false,
+      "constant_observed": false,
+      "findings_count": 0,
+      "attention": "none"
+    },
+    {
+      "position": 19,
+      "column": "PAY_AMT2",
+      "dtype": "int64",
+      "statistical_type": "Cuantitativa monetaria",
+      "description": "Monto pagado",
+      "rows": 30000,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_values": 7899,
+      "unique_ratio_pct": 26.33,
+      "zero_count": 5396,
+      "zero_pct_of_all_rows": 17.98667,
+      "all_missing": false,
+      "constant_observed": false,
+      "findings_count": 0,
+      "attention": "none"
+    },
+    {
+      "position": 2,
+      "column": "SEX",
+      "dtype": "int64",
+      "statistical_type": "Categórica nominal",
+      "description": "Sexo del cliente",
+      "rows": 30000,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_values": 2,
+      "unique_ratio_pct": 0.00667,
+      "zero_count": 0,
+      "zero_pct_of_all_rows": 0.0,
+      "all_missing": false,
+      "constant_observed": false,
+      "findings_count": 0,
+      "attention": "none"
+    }
+  ],
+  "findings": [
+    {
+      "id": "F0001",
+      "code": "numeric_sentinel_like",
+      "message": "Potential numeric codes detected",
+      "category": "unusual",
+      "level": "review",
+      "columns": [
+        "ID"
+      ],
+      "evidence": {
+        "codes": [
+          {
+            "value": 999,
+            "count": 1
+          },
+          {
+            "value": 9999,
+            "count": 1
+          }
+        ]
+      },
+      "method": "exact"
+    },
+    {
+      "id": "F0002",
+      "code": "numeric_sentinel_like",
+      "message": "Potential numeric codes detected",
+      "category": "unusual",
+      "level": "review",
+      "columns": [
+        "BILL_AMT1"
+      ],
+      "evidence": {
+        "codes": [
+          {
+            "value": 9999,
+            "count": 2
+          },
+          {
+            "value": 999,
+            "count": 2
+          }
+        ]
+      },
+      "method": "exact"
+    },
+    {
+      "id": "F0003",
+      "code": "numeric_sentinel_like",
+      "message": "Potential numeric codes detected",
+      "category": "unusual",
+      "level": "review",
+      "columns": [
+        "BILL_AMT2"
+      ],
+      "evidence": {
+        "codes": [
+          {
+            "value": 999,
+            "count": 1
+          },
+          {
+            "value": 9999,
+            "count": 1
+          }
+        ]
+      },
+      "method": "exact"
+    },
+    {
+      "id": "F0004",
+      "code": "numeric_sentinel_like",
+      "message": "Potential numeric codes detected",
+      "category": "unusual",
+      "level": "review",
+      "columns": [
+        "BILL_AMT3"
+      ],
+      "evidence": {
+        "codes": [
+          {
+            "value": 999,
+            "count": 2
+          }
+        ]
+      },
+      "method": "exact"
+    },
+    {
+      "id": "F0005",
+      "code": "numeric_sentinel_like",
+      "message": "Potential numeric codes detected",
+      "category": "unusual",
+      "level": "review",
+      "columns": [
+        "BILL_AMT4"
+      ],
+      "evidence": {
+        "codes": [
+          {
+            "value": 999,
+            "count": 2
+          },
+          {
+            "value": 9999,
+            "count": 2
+          }
+        ]
+      },
+      "method": "exact"
+    },
+    {
+      "id": "F0006",
+      "code": "numeric_sentinel_like",
+      "message": "Potential numeric codes detected",
+      "category": "unusual",
+      "level": "review",
+      "columns": [
+        "BILL_AMT5"
+      ],
+      "evidence": {
+        "codes": [
+          {
+            "value": 999,
+            "count": 3
+          },
+          {
+            "value": 9999,
+            "count": 2
+          }
+        ]
+      },
+      "method": "exact"
+    },
+    {
+      "id": "F0007",
+      "code": "numeric_sentinel_like",
+      "message": "Potential numeric codes detected",
+      "category": "unusual",
+      "level": "review",
+      "columns": [
+        "BILL_AMT6"
+      ],
+      "evidence": {
+        "codes": [
+          {
+            "value": 999,
+            "count": 4
+          }
+        ]
+      },
+      "method": "exact"
+    },
+    {
+      "id": "F0008",
+      "code": "numeric_sentinel_like",
+      "message": "Potential numeric codes detected",
+      "category": "unusual",
+      "level": "review",
+      "columns": [
+        "PAY_AMT1"
+      ],
+      "evidence": {
+        "codes": [
+          {
+            "value": 999,
+            "count": 1
+          }
+        ]
+      },
+      "method": "exact"
+    },
+    {
+      "id": "F0009",
+      "code": "numeric_sentinel_like",
+      "message": "Potential numeric codes detected",
+      "category": "unusual",
+      "level": "review",
+      "columns": [
+        "PAY_AMT3"
+      ],
+      "evidence": {
+        "codes": [
+          {
+            "value": 999,
+            "count": 2
+          }
+        ]
+      },
+      "method": "exact"
+    },
+    {
+      "id": "F0010",
+      "code": "numeric_sentinel_like",
+      "message": "Potential numeric codes detected",
+      "category": "unusual",
+      "level": "review",
+      "columns": [
+        "PAY_AMT4"
+      ],
+      "evidence": {
+        "codes": [
+          {
+            "value": 999,
+            "count": 3
+          }
+        ]
+      },
+      "method": "exact"
+    },
+    {
+      "id": "F0011",
+      "code": "numeric_sentinel_like",
+      "message": "Potential numeric codes detected",
+      "category": "unusual",
+      "level": "review",
+      "columns": [
+        "PAY_AMT5"
+      ],
+      "evidence": {
+        "codes": [
+          {
+            "value": 999,
+            "count": 4
+          }
+        ]
+      },
+      "method": "exact"
+    },
+    {
+      "id": "F0012",
+      "code": "numeric_sentinel_like",
+      "message": "Potential numeric codes detected",
+      "category": "unusual",
+      "level": "review",
+      "columns": [
+        "PAY_AMT6"
+      ],
+      "evidence": {
+        "codes": [
+          {
+            "value": 999,
+            "count": 7
+          }
+        ]
+      },
+      "method": "exact"
+    }
+  ],
+  "missing_groups": [],
+  "related_missingness": [],
+  "row_missing_distribution": [
+    {
+      "label": "0%",
+      "count": 30000,
+      "pct": 100.0
+    },
+    {
+      "label": ">0–10%",
+      "count": 0,
+      "pct": 0.0
+    },
+    {
+      "label": ">10–25%",
+      "count": 0,
+      "pct": 0.0
+    },
+    {
+      "label": ">25–50%",
+      "count": 0,
+      "pct": 0.0
+    },
+    {
+      "label": ">50–75%",
+      "count": 0,
+      "pct": 0.0
+    },
+    {
+      "label": ">75%",
+      "count": 0,
+      "pct": 0.0
+    }
+  ],
+  "audit_coverage": [
+    {
+      "check": "Column names",
+      "status": "completed",
+      "method": "exact",
+      "detail": ""
+    },
+    {
+      "check": "Basic per-column profiling",
+      "status": "completed",
+      "method": "exact",
+      "detail": ""
+    },
+    {
+      "check": "Missing values",
+      "status": "completed",
+      "method": "exact",
+      "detail": ""
+    },
+    {
+      "check": "Type and string checks",
+      "status": "completed",
+      "method": "exact",
+      "detail": "Mixed runtime types and null-like tokens checked on all non-missing string values"
+    },
+    {
+      "check": "Text numeric/date format hints",
+      "status": "completed",
+      "method": "exact",
+      "detail": "Random sample of up to 3,000 non-missing values per text column"
+    },
+    {
+      "check": "Category label normalization",
+      "status": "completed",
+      "method": "exact",
+      "detail": "Skipped 0 high-cardinality text columns (> 5,000 distinct values)"
+    },
+    {
+      "check": "Numeric placeholder codes",
+      "status": "completed",
+      "method": "exact",
+      "detail": ""
+    },
+    {
+      "check": "Declared special values",
+      "status": "not_configured",
+      "method": "exact",
+      "detail": "Extra user-provided codes; not interpreted as missing automatically"
+    },
+    {
+      "check": "Identifier consistency",
+      "status": "completed",
+      "method": "exact",
+      "detail": "Requires optional identifier metadata"
+    },
+    {
+      "check": "Identical missingness patterns",
+      "status": "completed",
+      "method": "exact",
+      "detail": ""
+    },
+    {
+      "check": "Related missingness",
+      "status": "completed",
+      "method": "exact",
+      "detail": "Not enough nonempty patterns"
+    },
+    {
+      "check": "Row-level missingness",
+      "status": "completed",
+      "method": "exact",
+      "detail": ""
+    },
+    {
+      "check": "Duplicate rows",
+      "status": "completed",
+      "method": "exact",
+      "detail": "Proven by a complete unique identifier; no expensive full-row comparison needed"
+    },
+    {
+      "check": "Identical columns",
+      "status": "completed",
+      "method": "exact",
+      "detail": ""
+    }
+  ],
+  "config": {
+    "high_missing_pct": 50.0,
+    "missing_pair_threshold": 0.95,
+    "missing_pair_sample_rows": 10000,
+    "missing_pair_max_columns": 140,
+    "identical_columns_max_columns": 400,
+    "duplicate_rows_max_cells": 60000000,
+    "string_scan_max_unique": 5000,
+    "run_duplicate_rows": true,
+    "run_identical_columns": true,
+    "run_related_missingness": true,
+    "run_string_checks": true,
+    "run_numeric_sentinels": true
+  },
+  "interpretation_notice": "Flags are quality signals, not evidence that a value is invalid. No corrections have been applied."
+}

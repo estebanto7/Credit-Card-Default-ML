@@ -13,3 +13,14 @@ TABLES_DIR = RESULTS_DIR / "tablas"
 MODELS_DIR = RESULTS_DIR / "modelos"
 PREDICTIONS_DIR = RESULTS_DIR / "predicciones"
 REPORT_DIR = PROJECT_ROOT / "informe"
+
+# Paleta cromática del proyecto
+
+COLORS = {
+    "non_default": "#389578",
+    "default": "#CE6666",
+    "text": "#2A4163",
+    "primary": "#416F91",
+    "reference": "#E5AC52",
+    "background": "#F2F2F2"
+}
