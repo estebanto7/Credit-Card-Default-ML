@@ -15,9 +15,24 @@ inicia el análisis estadístico.
 
 ## Análisis y selección de variables
 
-- La ingeniería de variables se fundamentará en literatura y soluciones de
-  Kaggle.
-- PCA, MCA y LDA tendrán fines exploratorios.
+- El análisis exploratorio multivariado estudiará la estructura de las
+  variables originales mediante FAMD, además de identificar perfiles atípicos,
+  diferencias entre clases, patrones dirigidos y comportamiento financiero
+  histórico.
+- El análisis exploratorio y la ingeniería de variables serán etapas
+  iterativas y complementarias: los hallazgos del EDA orientarán la construcción
+  de características y las variables construidas podrán motivar nuevas
+  preguntas exploratorias.
+- La ingeniería de variables se fundamentará en conocimiento del dominio,
+  literatura científica y soluciones de Kaggle, considerando también los
+  hallazgos del EDA.
+- La evaluación del enriquecimiento estudiará las características construidas,
+  sus relaciones con las variables originales, posibles redundancias y cambios
+  en la estructura multivariada. Se podrán considerar proyecciones
+  suplementarias o un nuevo FAMD, sin fijar todavía una técnica definitiva.
+- La selección de variables evaluará la utilidad predictiva de distintos
+  conjuntos de predictores para elegir una representación adecuada para los
+  modelos de clasificación.
 - Los métodos globales de filtrado de variables se compararán empíricamente
   mediante AUC, sin imponer una tolerancia fija.
 
