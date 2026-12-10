@@ -8,13 +8,15 @@ tarjetas de crédito. La documentación académica se redactará en español.
 
 ## Fuente de datos
 
-La fuente prevista es **Default of Credit Card Clients**, conjunto de datos 350
-del UCI Machine Learning Repository. El dataset no se ha descargado ni se
-incluye en este repositorio.
+La fuente es **Default of Credit Card Clients** (conjunto de datos 350 del UCI
+Machine Learning Repository). El notebook de preparación obtiene los datos
+mediante `ucimlrepo`. Los archivos originales y procesados se guardan localmente
+en `datos/` y están excluidos del control de versiones; cada usuario debe
+descargarlos o generarlos al ejecutar el flujo.
 
 ## Estructura
 
-- `notebooks/`: los 11 notebooks organizados por etapas de preparación,
+- `notebooks/`: los 9 notebooks organizados por etapas de preparación,
   exploración, ingeniería, selección y modelado.
 - `utils/`: configuración de rutas y utilidades reutilizables para datos.
 - `datos/originales/` y `datos/procesados/`: directorios locales excluidos del
@@ -38,40 +40,40 @@ incluye en este repositorio.
 3. [`03_ingenieria_variables.ipynb`](./notebooks/03_ingenieria_variables.ipynb):
    construcción de características financieras basada en el dominio, la
    literatura científica y los hallazgos exploratorios.
-4. [`04_evaluacion_enriquecimiento.ipynb`](./notebooks/04_evaluacion_enriquecimiento.ipynb):
-   evaluación de las características construidas, sus relaciones,
-   redundancias y cambios en la estructura multivariada.
-5. [`05_seleccion_variables.ipynb`](./notebooks/05_seleccion_variables.ipynb):
-   evaluación de la utilidad predictiva de conjuntos de predictores y selección
-   de una representación para los clasificadores.
-6. [`06_bagging.ipynb`](./notebooks/modelos/06_bagging.ipynb),
-   [`07_random_forest.ipynb`](./notebooks/modelos/07_random_forest.ipynb),
-   [`08_gradient_boosting.ipynb`](./notebooks/modelos/08_gradient_boosting.ipynb)
-   y [`09_svm.ipynb`](./notebooks/modelos/09_svm.ipynb): desarrollo de los
+4. [`04_evaluacion_y_seleccion_variables.ipynb`](./notebooks/04_evaluacion_y_seleccion_variables.ipynb):
+   evaluación de la representación enriquecida y selección global de variables,
+   con énfasis en redundancia e información complementaria.
+5. [`05_bagging.ipynb`](./notebooks/modelos/05_bagging.ipynb),
+   [`06_random_forest.ipynb`](./notebooks/modelos/06_random_forest.ipynb),
+   [`07_gradient_boosting.ipynb`](./notebooks/modelos/07_gradient_boosting.ipynb)
+   y [`08_svm.ipynb`](./notebooks/modelos/08_svm.ipynb): desarrollo de los
    modelos de clasificación.
-7. [`10_calibracion.ipynb`](./notebooks/evaluacion/10_calibracion.ipynb) y
-   [`11_comparacion_final.ipynb`](./notebooks/evaluacion/11_comparacion_final.ipynb):
-   calibración y comparación final.
+6. [`09_comparacion_final.ipynb`](./notebooks/evaluacion/09_comparacion_final.ipynb):
+   comparación final de los modelos mediante métricas de desempeño.
 
 El análisis exploratorio y la ingeniería de variables son etapas iterativas y
 complementarias: los hallazgos de una pueden orientar la revisión de la otra.
-La evaluación del enriquecimiento examina las variables construidas antes de
-la selección de predictores.
+La evaluación de las variables enriquecidas y su selección se realizan en una
+misma etapa antes del desarrollo de los modelos.
 
 ## Entorno de trabajo
 
-El entorno preparado en este repositorio utiliza Python 3.11.9, pues Python
-3.12 no está instalado en el equipo. Para activarlo en PowerShell:
+El entorno preparado en este repositorio utiliza Python 3.11. Para crear e
+instalar las dependencias en PowerShell:
 
 ```powershell
+py -3.11 -m venv .venv
 .\.venv\Scripts\Activate.ps1
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
 ```
 
-Las versiones instaladas de las dependencias directas están fijadas en
-`requirements.txt`. En VS Code, abre la raíz del repositorio. La configuración
-del workspace selecciona `.venv` como intérprete y establece la raíz del
-proyecto como directorio de trabajo de Jupyter, por lo que las utilidades se
-pueden importar desde cualquiera de las subcarpetas de notebooks, por ejemplo:
+Las versiones de las dependencias directas están fijadas en
+[`requirements.txt`](./requirements.txt). En VS Code, abre la raíz del
+repositorio y selecciona `.venv\Scripts\python.exe` como intérprete o el kernel
+`Python (.venv) Credit-Card-Default-ML`. La raíz del proyecto debe ser el
+directorio de trabajo de Jupyter para que las utilidades se puedan importar
+desde cualquiera de las subcarpetas de notebooks, por ejemplo:
 
 ```python
 from utils.config import PROJECT_ROOT
@@ -83,7 +85,56 @@ Si VS Code no selecciona el kernel automáticamente, elige el intérprete
 `.venv\Scripts\python.exe` o el kernel `Python (.venv) Credit-Card-Default-ML`
 en el selector de kernel del notebook.
 
-## Metodología
+Los objetivos y decisiones metodológicas de cada etapa se describen en sus
+respectivos notebooks.
 
-Los acuerdos metodológicos actuales y sus detalles están documentados en
-[`DECISIONES.md`](./DECISIONES.md).
+<center>
+
+## Flujo de trabajo
+</center>
+
+
+```mermaid
+flowchart TD
+    A[Conjunto de datos original] --> B[Preparación y auditoría]
+    B --> C{Partición estratificada}
+
+    C -->|70% - 21,000 clientes| D[Entrenamiento]
+    C -->|30% - 9,000 clientes| T[Prueba independiente]
+
+    D --> E[Análisis exploratorio multivariado]
+    E --> F[Ingeniería de variables]
+    F --> G[Evaluación y selección de variables]
+    G --> H[Subconjunto NMI-HC-JMI: 61 predictores]
+
+    H --> I1[Bagging]
+    H --> I2[Random Forest]
+    H --> I3[Gradient Boosting]
+    H --> I4[SVM RBF]
+
+    I1 --> J1[Optimización OOB]
+    I2 --> J2[Optimización OOB]
+    I3 --> J3[Optimización 5-Fold CV]
+    I4 --> J4[Optimización 5-Fold CV]
+
+    J1 --> K[Modelos optimizados]
+    J2 --> K
+    J3 --> K
+    J4 --> K
+
+    K --> L[Evaluación y comparación final]
+    T --> L
+
+    L --> M{Poder predictivo y parsimonia}
+    M --> N[Selección del modelo final]
+
+    classDef start fill:#416F91,color:#ffffff,stroke:#416F91
+    classDef process fill:#F2F2F2,color:#2A4163,stroke:#416F91
+    classDef decision fill:#E5AC52,color:#2A4163,stroke:#E5AC52
+    classDef final fill:#389578,color:#ffffff,stroke:#389578
+
+    class A start
+    class B,D,E,F,G,H,I1,I2,I3,I4,J1,J2,J3,J4,K,L,T process
+    class C,M decision
+    class N final
+```
