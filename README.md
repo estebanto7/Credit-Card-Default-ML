@@ -81,6 +81,9 @@ from utils.data_quality import audit_dataframe
 from utils.data_utils import load_csv
 ```
 
+La búsqueda de hiperparámetros del modelo de boosting usa Optuna con el
+muestreador TPE (`optuna.samplers.TPESampler`).
+
 Si VS Code no selecciona el kernel automáticamente, elige el intérprete
 `.venv\Scripts\python.exe` o el kernel `Python (.venv) Credit-Card-Default-ML`
 en el selector de kernel del notebook.
